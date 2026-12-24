@@ -1,11 +1,11 @@
 # 🏨 Hotel Booking Data Analysis
 
-📌 About the Project
+**📌 About the Project**
 
 The main purpose of this project is to understand hotel booking patterns, booking cancellations, customer behaviour, and room pricing.
 Through this project, I explored the differences between City Hotels and Resort Hotels and identified useful insights that can help hotels understand their booking performance.
 
-🎯 Project Objectives
+**🎯 Project Objectives**
 
 ->Understand hotel booking patterns.
 
@@ -23,7 +23,7 @@ Through this project, I explored the differences between City Hotels and Resort 
 
 ->Provide business insights and recommendations.
 
-🛠️ Tools and Technologies Used 
+**🛠️ Tools and Technologies Used** 
 
 ->Python – For data analysis.
 
@@ -35,7 +35,7 @@ Through this project, I explored the differences between City Hotels and Resort 
 
 ->Seaborn – For data visualization.
 
-🔍 Project Steps
+**🔍 Project Steps**
 
 1. Data Loading and Exploration
 
@@ -108,7 +108,7 @@ Multivariate Analysis
 
 -->Monthly Booking Trends by Hotel Type
 
-📊 Key Findings
+**📊 Key Findings**
 
 ->City Hotels have more bookings than Resort Hotels.
 
@@ -124,7 +124,7 @@ Multivariate Analysis
 
 ->Booking volumes for both hotel types are highest in August in the monthly chart.
 
-💡 Business Recommendations
+**💡 Business Recommendations**
 
 ->Improve booking confirmation and cancellation management.
 
@@ -136,11 +136,11 @@ Multivariate Analysis
 
 ->Monitor room prices and investigate unusual ADR values.
 
-📁 Project File
+**📁 Project File**
 
 Here is the Google Colab notebook link for this project: https://colab.research.google.com/drive/1vjhLfTdx0VU22s-8559_M4EgMxSfn83Y?usp=sharing
 
-📚 What I Learned
+**📚 What I Learned**
 
 While completing this project, I gained practical experience in:
 
